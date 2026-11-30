@@ -1,0 +1,4 @@
+Attribute,Privileged,Unprivileged,N_Priv,N_Unpriv,P(Y=1|Priv),P(Y=1|Unpriv),SPD,DI,Passes_80pct_Rule
+sex,Male,Female,4355,2158,0.2599,0.0811,-0.1788,0.312,False
+race,White,Black,5533,662,0.2156,0.0831,-0.1325,0.3853,False
+race,White,Non-White,5533,980,0.2156,0.1163,-0.0993,0.5395,False
