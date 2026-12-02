@@ -1,7 +1,7 @@
 Attribute,Privileged,Unprivileged,N_Priv,N_Unpriv,P(Y=1|Priv),P(Y=1|Unpriv),SPD,DI,Passes_80pct_Rule
-sex,Male,Female,17435,8613,0.3062,0.1084,-0.1978,0.3541,False
-race,White,Black,22283,2462,0.2561,0.1194,-0.1367,0.4663,False
-race,White,Non-White,22283,3765,0.2561,0.1503,-0.1058,0.587,False
-race,White,Asian-Pac-Islander,22283,839,0.2561,0.267,0.0109,1.0424,True
-race,White,Amer-Indian-Eskimo,22283,238,0.2561,0.1134,-0.1427,0.4429,False
-race,White,Other,22283,226,0.2561,0.0929,-0.1632,0.3628,False
+sex,Male,Female,17435,8613,0.3062,0.1084,-0.1978,0.3541,FALSE
+race,White,Black,22283,2462,0.2561,0.1194,-0.1367,0.4663,FALSE
+race,White,Non-White,22283,3765,0.2561,0.1503,-0.1058,0.587,FALSE
+race,White,Asian-Pac-Islander,22283,839,0.2561,0.267,0.0109,1.0424,TRUE
+race,White,Amer-Indian-Eskimo,22283,238,0.2561,0.1134,-0.1427,0.4429,FALSE
+race,White,Other,22283,226,0.2561,0.0929,-0.1632,0.3628,FALSE
